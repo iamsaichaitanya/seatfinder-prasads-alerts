@@ -1,0 +1,10 @@
+{
+  "city": "Hyderabad",
+  "movie": "Avengers: Doomsday",
+  "date": "2026-11-26",
+  "platform": "bms",
+  "min_seats": 2,
+  "limit": 10,
+  "venue_id": "PRHN",
+  "venue_name": "Prasads Multiplex"
+}
